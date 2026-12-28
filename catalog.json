@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "P001",
+    "name": "Basmati Rice 1kg",
+    "category": "Groceries",
+    "description": "Long grain aged basmati rice for biryani and pulao",
+    "price": 18.9,
+    "specs": {
+      "weight": "1kg",
+      "origin": "Punjab"
+    },
+    "stock": 40
+  },
+  {
+    "id": "P002",
+    "name": "Basmati Rice 500g",
+    "category": "Groceries",
+    "description": "Long grain basmati rice, smaller pack",
+    "price": 10.5,
+    "specs": {
+      "weight": "500g"
+    },
+    "stock": 35
+  },
+  {
+    "id": "P003",
+    "name": "Basmati Rice 0.5kg",
+    "category": "Groceries",
+    "description": "Aged basmati rice half kilo bag",
+    "price": 10.9,
+    "specs": {
+      "weight": "0.5kg",
+      "origin": "Punjab"
+    },
+    "stock": 0
+  },
+  {
+    "id": "P004",
+    "name": "Jasmine Rice 1kg",
+    "category": "Groceries",
+    "description": "Fragrant jasmine rice",
+    "price": 15.5,
+    "specs": {
+      "weight": "1kg"
+    },
+    "stock": 28
+  },
+  {
+    "id": "P005",
+    "name": "Brown Rice 1kg",
+    "category": "Groceries",
+    "description": "Whole grain brown rice, high fibre",
+    "price": 16.0,
+    "specs": {
+      "weight": "1kg",
+      "fibre": "high"
+    },
+    "stock": 22
+  },
+  {
+    "id": "P006",
+    "name": "Rolled Oats 500g",
+    "category": "Groceries",
+    "description": "Whole rolled oats for breakfast porridge",
+    "price": 9.9,
+    "specs": {
+      "weight": "500g"
+    },
+    "stock": 50
+  },
+  {
+    "id": "P007",
+    "name": "Rolled Oats 0.5kg",
+    "category": "Groceries",
+    "description": "Breakfast oats, resealable pouch",
+    "price": 10.4,
+    "specs": {},
+    "stock": 44
+  },
+  {
+    "id": "P008",
+    "name": "Instant Oats 1kg",
+    "category": "Groceries",
+    "description": "Quick cook instant oatmeal",
+    "price": 14.0,
+    "specs": {
+      "weight": "1kg"
+    },
+    "stock": 31
+  },
+  {
+    "id": "P009",
+    "name": "Almond Milk 1L",
+    "category": "Groceries",
+    "description": "Unsweetened almond milk, dairy free",
+    "price": 12.9,
+    "specs": {
+      "volume": "1L",
+      "sugar": "0g"
+    },
+    "stock": 26
+  },
+  {
+    "id": "P010",
+    "name": "Almond Milk 1000ml",
+    "category": "Groceries",
+    "description": "Almond drink, no added sugar",
+    "price": 12.5,
+    "specs": {
+      "volume": "1000ml"
+    },
+    "stock": 19
+  },
+  {
+    "id": "P011",
+    "name": "Oat Milk 1L",
+    "category": "Groceries",
+    "description": "Creamy oat milk for coffee",
+    "price": 13.5,
+    "specs": {
+      "volume": "1L"
+    },
+    "stock": 33
+  },
+  {
+    "id": "P012",
+    "name": "Greek Yogurt 500g",
+    "category": "Groceries",
+    "description": "Thick strained greek yogurt, high protein",
+    "price": 11.9,
+    "specs": {
+      "weight": "500g",
+      "protein": "10g"
+    },
+    "stock": 24
+  },
+  {
+    "id": "P013",
+    "name": "Greek Yogurt 0.5kg",
+    "category": "Groceries",
+    "description": "Greek style yogurt tub",
+    "price": 11.5,
+    "specs": {
+      "weight": "0.5kg"
+    },
+    "stock": 18
+  },
+  {
+    "id": "P014",
+    "name": "Peanut Butter 350g",
+    "category": "Groceries",
+    "description": "Crunchy peanut butter, no palm oil",
+    "price": 15.9,
+    "specs": {},
+    "stock": 29
+  },
+  {
+    "id": "P015",
+    "name": "Almond Butter 250g",
+    "category": "Groceries",
+    "description": "Smooth almond butter spread",
+    "price": 24.9,
+    "specs": {
+      "weight": "250g"
+    },
+    "stock": 12
+  },
+  {
+    "id": "P016",
+    "name": "Olive Oil 500ml",
+    "category": "Groceries",
+    "description": "Extra virgin olive oil, cold pressed",
+    "price": 32.9,
+    "specs": {
+      "volume": "500ml"
+    },
+    "stock": 20
+  },
+  {
+    "id": "P017",
+    "name": "Olive Oil 0.5L",
+    "category": "Groceries",
+    "description": "Extra virgin olive oil bottle",
+    "price": 33.5,
+    "specs": {
+      "volume": "0.5L"
+    },
+    "stock": 15
+  },
+  {
+    "id": "P018",
+    "name": "Coconut Oil 500ml",
+    "category": "Groceries",
+    "description": "Virgin coconut oil for cooking",
+    "price": 21.9,
+    "specs": {
+      "volume": "500ml"
+    },
+    "stock": 17
+  },
+  {
+    "id": "P019",
+    "name": "Organic Honey 340g",
+    "category": "Groceries",
+    "description": "Raw organic honey jar",
+    "price": 27.9,
+    "specs": {
+      "weight": "340g"
+    },
+    "stock": 21
+  },
+  {
+    "id": "P020",
+    "name": "Honey 500g",
+    "category": "Groceries",
+    "description": "Pure honey squeeze bottle",
+    "price": 29.9,
+    "specs": {
+      "weight": "500g"
+    },
+    "stock": 25
+  },
+  {
+    "id": "P021",
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "description": "Bluetooth over-ear headphones with noise cancelling",
+    "price": 199.0,
+    "specs": {
+      "bluetooth": "5.3"
+    },
+    "stock": 14
+  },
+  {
+    "id": "P022",
+    "name": "Wireless Headphones Pro",
+    "category": "Electronics",
+    "description": "Premium noise cancelling headphones, spatial audio",
+    "price": 299.0,
+    "specs": {
+      "battery": "60h"
+    },
+    "stock": 9
+  },
+  {
+    "id": "P023",
+    "name": "Bluetooth Earbuds",
+    "category": "Electronics",
+    "description": "True wireless earbuds with charging case",
+    "price": 89.0,
+    "specs": {
+      "battery": "24h"
+    },
+    "stock": 38
+  },
+  {
+    "id": "P024",
+    "name": "Bluetooth Earbuds Lite",
+    "category": "Electronics",
+    "description": "Budget wireless earbuds",
+    "price": 59.0,
+    "specs": {
+      "battery": "18h"
+    },
+    "stock": 42
+  },
+  {
+    "id": "P025",
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "description": "Hot swappable mechanical keyboard, RGB",
+    "price": 149.0,
+    "specs": {
+      "switch": "brown",
+      "layout": "75%"
+    },
+    "stock": 16
+  },
+  {
+    "id": "P026",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "description": "Ergonomic wireless mouse, silent clicks",
+    "price": 69.0,
+    "specs": {
+      "dpi": "4000"
+    },
+    "stock": 30
+  },
+  {
+    "id": "P027",
+    "name": "USB-C Hub 7-in-1",
+    "category": "Electronics",
+    "description": "USB-C hub with HDMI and card reader",
+    "price": 79.0,
+    "specs": {
+      "ports": "7"
+    },
+    "stock": 27
+  },
+  {
+    "id": "P028",
+    "name": "USB C Cable 1m",
+    "category": "Electronics",
+    "description": "Braided USB-C fast charge cable 1 metre",
+    "price": 19.0,
+    "specs": {
+      "power": "100W"
+    },
+    "stock": 80
+  },
+  {
+    "id": "P029",
+    "name": "USB-C Cable 100cm",
+    "category": "Electronics",
+    "description": "Fast charging cable, braided nylon",
+    "price": 18.5,
+    "specs": {
+      "length": "100cm"
+    },
+    "stock": 75
+  },
+  {
+    "id": "P030",
+    "name": "Power Bank 10000mAh",
+    "category": "Electronics",
+    "description": "Portable charger 10000 mAh, USB-C",
+    "price": 59.0,
+    "specs": {
+      "capacity": "10000mAh"
+    },
+    "stock": 34
+  },
+  {
+    "id": "P031",
+    "name": "Power Bank 20000mAh",
+    "category": "Electronics",
+    "description": "High capacity power bank for travel",
+    "price": 89.0,
+    "specs": {
+      "capacity": "20000mAh"
+    },
+    "stock": 22
+  },
+  {
+    "id": "P032",
+    "name": "Smart Watch Series 5",
+    "category": "Electronics",
+    "description": "Fitness smart watch with heart rate and GPS",
+    "price": 249.0,
+    "specs": {
+      "screen": "1.4in",
+      "gps": "yes"
+    },
+    "stock": 11
+  },
+  {
+    "id": "P033",
+    "name": "Fitness Tracker Band",
+    "category": "Electronics",
+    "description": "Activity tracker band, sleep monitoring",
+    "price": 99.0,
+    "specs": {
+      "battery": "14d"
+    },
+    "stock": 29
+  },
+  {
+    "id": "P034",
+    "name": "Laptop Stand Aluminium",
+    "category": "Electronics",
+    "description": "Adjustable aluminium laptop stand",
+    "price": 89.0,
+    "specs": {
+      "material": "aluminium"
+    },
+    "stock": 18
+  },
+  {
+    "id": "P035",
+    "name": "Monitor Light Bar",
+    "category": "Electronics",
+    "description": "Screen light bar for desk setup",
+    "price": 119.0,
+    "specs": {},
+    "stock": 13
+  },
+  {
+    "id": "P036",
+    "name": "Ceramic Dinner Set 16pc",
+    "category": "Home",
+    "description": "16 piece ceramic dinnerware set for four",
+    "price": 129.0,
+    "specs": {
+      "pieces": "16"
+    },
+    "stock": 8
+  },
+  {
+    "id": "P037",
+    "name": "Non-Stick Frying Pan 28cm",
+    "category": "Home",
+    "description": "Non stick frying pan, induction ready",
+    "price": 79.0,
+    "specs": {
+      "diameter": "28cm"
+    },
+    "stock": 20
+  },
+  {
+    "id": "P038",
+    "name": "Stainless Steel Pot 3L",
+    "category": "Home",
+    "description": "Stainless steel cooking pot with lid",
+    "price": 99.0,
+    "specs": {
+      "volume": "3L"
+    },
+    "stock": 15
+  },
+  {
+    "id": "P039",
+    "name": "Electric Kettle 1.7L",
+    "category": "Home",
+    "description": "Fast boil electric kettle, auto shut off",
+    "price": 89.0,
+    "specs": {
+      "volume": "1.7L",
+      "power": "2200W"
+    },
+    "stock": 23
+  },
+  {
+    "id": "P040",
+    "name": "Electric Kettle 1700ml",
+    "category": "Home",
+    "description": "Cordless kettle, stainless interior",
+    "price": 85.0,
+    "specs": {
+      "volume": "1700ml"
+    },
+    "stock": 19
+  },
+  {
+    "id": "P041",
+    "name": "Air Fryer 5L",
+    "category": "Home",
+    "description": "Digital air fryer, family size basket",
+    "price": 299.0,
+    "specs": {
+      "volume": "5L"
+    },
+    "stock": 10
+  },
+  {
+    "id": "P042",
+    "name": "Air Fryer 4L",
+    "category": "Home",
+    "description": "Compact air fryer for small kitchens",
+    "price": 229.0,
+    "specs": {},
+    "stock": 12
+  },
+  {
+    "id": "P043",
+    "name": "Coffee Maker Drip",
+    "category": "Home",
+    "description": "Programmable drip coffee machine",
+    "price": 179.0,
+    "specs": {
+      "volume": "1.25L"
+    },
+    "stock": 9
+  },
+  {
+    "id": "P044",
+    "name": "Espresso Machine Compact",
+    "category": "Home",
+    "description": "Compact espresso maker with milk frother",
+    "price": 499.0,
+    "specs": {
+      "pressure": "15bar"
+    },
+    "stock": 5
+  },
+  {
+    "id": "P045",
+    "name": "Cotton Bedsheet Queen",
+    "category": "Home",
+    "description": "100 percent cotton bedsheet set queen size",
+    "price": 119.0,
+    "specs": {
+      "size": "queen",
+      "material": "cotton"
+    },
+    "stock": 26
+  },
+  {
+    "id": "P046",
+    "name": "Memory Foam Pillow",
+    "category": "Home",
+    "description": "Contoured memory foam pillow for neck support",
+    "price": 89.0,
+    "specs": {
+      "material": "memory foam"
+    },
+    "stock": 31
+  },
+  {
+    "id": "P047",
+    "name": "Desk Lamp LED",
+    "category": "Home",
+    "description": "LED desk lamp with adjustable arm",
+    "price": 69.0,
+    "specs": {
+      "brightness": "800lm"
+    },
+    "stock": 28
+  },
+  {
+    "id": "P048",
+    "name": "Scented Candle Lavender",
+    "category": "Home",
+    "description": "Lavender scented soy candle",
+    "price": 29.9,
+    "specs": {
+      "burn": "40h"
+    },
+    "stock": 45
+  },
+  {
+    "id": "P049",
+    "name": "Yoga Mat 6mm",
+    "category": "Fitness",
+    "description": "Non slip yoga mat 6mm thick with strap",
+    "price": 59.0,
+    "specs": {},
+    "stock": 36
+  },
+  {
+    "id": "P050",
+    "name": "Yoga Mat Pro 8mm",
+    "category": "Fitness",
+    "description": "Extra thick exercise mat for joints",
+    "price": 79.0,
+    "specs": {
+      "thickness": "8mm"
+    },
+    "stock": 24
+  },
+  {
+    "id": "P051",
+    "name": "Adjustable Dumbbell 10kg",
+    "category": "Fitness",
+    "description": "Adjustable dumbbell up to 10 kilograms",
+    "price": 149.0,
+    "specs": {
+      "weight": "10kg"
+    },
+    "stock": 14
+  },
+  {
+    "id": "P052",
+    "name": "Dumbbell Set 2x5kg",
+    "category": "Fitness",
+    "description": "Pair of 5kg dumbbells for home gym",
+    "price": 99.0,
+    "specs": {
+      "weight": "2x5kg"
+    },
+    "stock": 17
+  },
+  {
+    "id": "P053",
+    "name": "Resistance Bands Set",
+    "category": "Fitness",
+    "description": "Set of 5 resistance bands with bag",
+    "price": 39.9,
+    "specs": {
+      "pieces": "5"
+    },
+    "stock": 52
+  },
+  {
+    "id": "P054",
+    "name": "Protein Powder Whey 1kg",
+    "category": "Fitness",
+    "description": "Whey protein isolate chocolate flavour",
+    "price": 159.0,
+    "specs": {
+      "weight": "1kg",
+      "protein": "24g"
+    },
+    "stock": 21
+  },
+  {
+    "id": "P055",
+    "name": "Protein Powder Whey 1000g",
+    "category": "Fitness",
+    "description": "Whey protein powder vanilla",
+    "price": 155.0,
+    "specs": {
+      "weight": "1000g"
+    },
+    "stock": 18
+  },
+  {
+    "id": "P056",
+    "name": "Creatine Monohydrate 300g",
+    "category": "Fitness",
+    "description": "Micronized creatine powder unflavoured",
+    "price": 69.0,
+    "specs": {},
+    "stock": 27
+  },
+  {
+    "id": "P057",
+    "name": "Running Shoes Lightweight",
+    "category": "Fitness",
+    "description": "Breathable lightweight running shoes",
+    "price": 199.0,
+    "specs": {
+      "drop": "8mm"
+    },
+    "stock": 16
+  },
+  {
+    "id": "P058",
+    "name": "Trail Running Shoes",
+    "category": "Fitness",
+    "description": "Grip trail shoes for rough terrain",
+    "price": 229.0,
+    "specs": {
+      "drop": "6mm"
+    },
+    "stock": 12
+  },
+  {
+    "id": "P059",
+    "name": "Vitamin D3 1000IU",
+    "category": "Health",
+    "description": "Vitamin D3 softgels 60 count",
+    "price": 34.9,
+    "specs": {
+      "count": "60",
+      "dose": "1000IU"
+    },
+    "stock": 48
+  },
+  {
+    "id": "P060",
+    "name": "Omega 3 Fish Oil",
+    "category": "Health",
+    "description": "Omega-3 fish oil capsules 90 count",
+    "price": 44.9,
+    "specs": {
+      "count": "90"
+    },
+    "stock": 39
+  },
+  {
+    "id": "P061",
+    "name": "Multivitamin Daily",
+    "category": "Health",
+    "description": "Daily multivitamin tablets for adults",
+    "price": 39.9,
+    "specs": {
+      "count": "30"
+    },
+    "stock": 44
+  },
+  {
+    "id": "P062",
+    "name": "Hand Sanitizer 500ml",
+    "category": "Health",
+    "description": "Alcohol hand sanitizer pump bottle",
+    "price": 14.9,
+    "specs": {
+      "volume": "500ml"
+    },
+    "stock": 60
+  },
+  {
+    "id": "P063",
+    "name": "Hand Sanitizer 0.5L",
+    "category": "Health",
+    "description": "Sanitising gel refill",
+    "price": 13.9,
+    "specs": {},
+    "stock": 55
+  },
+  {
+    "id": "P064",
+    "name": "Sunscreen SPF50 100ml",
+    "category": "Health",
+    "description": "Broad spectrum sunscreen SPF 50",
+    "price": 39.9,
+    "specs": {
+      "volume": "100ml",
+      "spf": "50"
+    },
+    "stock": 33
+  },
+  {
+    "id": "P065",
+    "name": "Moisturiser Face Cream 50ml",
+    "category": "Beauty",
+    "description": "Hydrating face moisturiser for dry skin",
+    "price": 49.9,
+    "specs": {
+      "volume": "50ml"
+    },
+    "stock": 25
+  },
+  {
+    "id": "P066",
+    "name": "Vitamin C Serum 30ml",
+    "category": "Beauty",
+    "description": "Brightening vitamin C face serum",
+    "price": 59.9,
+    "specs": {
+      "volume": "30ml"
+    },
+    "stock": 22
+  },
+  {
+    "id": "P067",
+    "name": "Shampoo Sulfate Free 300ml",
+    "category": "Beauty",
+    "description": "Gentle sulfate free shampoo",
+    "price": 34.9,
+    "specs": {
+      "volume": "300ml"
+    },
+    "stock": 30
+  },
+  {
+    "id": "P068",
+    "name": "Conditioner Repair 300ml",
+    "category": "Beauty",
+    "description": "Repair conditioner for damaged hair",
+    "price": 34.9,
+    "specs": {
+      "volume": "300ml"
+    },
+    "stock": 28
+  },
+  {
+    "id": "P069",
+    "name": "Electric Toothbrush",
+    "category": "Beauty",
+    "description": "Rechargeable electric toothbrush, 5 modes",
+    "price": 129.0,
+    "specs": {
+      "battery": "60d"
+    },
+    "stock": 19
+  },
+  {
+    "id": "P070",
+    "name": "Notebook A5 Dotted",
+    "category": "Stationery",
+    "description": "Dotted journal notebook A5 hardcover",
+    "price": 24.9,
+    "specs": {
+      "pages": "192"
+    },
+    "stock": 70
+  },
+  {
+    "id": "P071",
+    "name": "Ballpoint Pens 10 Pack",
+    "category": "Stationery",
+    "description": "Blue ballpoint pens pack of ten",
+    "price": 12.9,
+    "specs": {
+      "count": "10"
+    },
+    "stock": 90
+  },
+  {
+    "id": "P072",
+    "name": "Gel Pens Set 12 Colours",
+    "category": "Stationery",
+    "description": "Coloured gel pen set for journaling",
+    "price": 19.9,
+    "specs": {
+      "count": "12"
+    },
+    "stock": 65
+  },
+  {
+    "id": "P073",
+    "name": "Desk Organizer Bamboo",
+    "category": "Stationery",
+    "description": "Bamboo desk organiser with compartments",
+    "price": 44.9,
+    "specs": {
+      "material": "bamboo"
+    },
+    "stock": 21
+  },
+  {
+    "id": "P074",
+    "name": "Backpack Laptop 15.6in",
+    "category": "Travel",
+    "description": "Water resistant laptop backpack with USB port",
+    "price": 129.0,
+    "specs": {
+      "laptop": "15.6in"
+    },
+    "stock": 18
+  },
+  {
+    "id": "P075",
+    "name": "Travel Duffel Bag 40L",
+    "category": "Travel",
+    "description": "Carry on duffel bag 40 litres",
+    "price": 99.0,
+    "specs": {
+      "volume": "40L"
+    },
+    "stock": 15
+  },
+  {
+    "id": "P076",
+    "name": "Packing Cubes Set 6",
+    "category": "Travel",
+    "description": "Compression packing cubes set of six",
+    "price": 49.9,
+    "specs": {
+      "pieces": "6"
+    },
+    "stock": 40
+  },
+  {
+    "id": "P077",
+    "name": "Insulated Water Bottle 750ml",
+    "category": "Travel",
+    "description": "Vacuum insulated steel bottle keeps cold 24h",
+    "price": 59.9,
+    "specs": {},
+    "stock": 37
+  },
+  {
+    "id": "P078",
+    "name": "Water Bottle 0.75L",
+    "category": "Travel",
+    "description": "Stainless sports bottle three quarter litre",
+    "price": 54.9,
+    "specs": {
+      "volume": "0.75L"
+    },
+    "stock": 33
+  },
+  {
+    "id": "P079",
+    "name": "Board Game Strategy",
+    "category": "Toys",
+    "description": "Two to four player strategy board game",
+    "price": 89.9,
+    "specs": {
+      "players": "2-4"
+    },
+    "stock": 14
+  },
+  {
+    "id": "P080",
+    "name": "Building Blocks 500pc",
+    "category": "Toys",
+    "description": "Creative building block set 500 pieces",
+    "price": 79.9,
+    "specs": {
+      "pieces": "500"
+    },
+    "stock": 20
+  },
+  {
+    "id": "P081",
+    "name": "Plush Teddy Bear 40cm",
+    "category": "Toys",
+    "description": "Soft plush teddy bear 40 centimetres",
+    "price": 49.9,
+    "specs": {
+      "height": "40cm"
+    },
+    "stock": 26
+  },
+  {
+    "id": "P082",
+    "name": "Dog Food Dry 3kg",
+    "category": "Pets",
+    "description": "Dry dog food chicken and rice",
+    "price": 89.9,
+    "specs": {
+      "weight": "3kg"
+    },
+    "stock": 23
+  },
+  {
+    "id": "P083",
+    "name": "Cat Food Dry 2kg",
+    "category": "Pets",
+    "description": "Indoor cat dry food salmon",
+    "price": 79.9,
+    "specs": {
+      "weight": "2kg"
+    },
+    "stock": 27
+  },
+  {
+    "id": "P084",
+    "name": "Cat Litter 10L",
+    "category": "Pets",
+    "description": "Clumping cat litter low dust",
+    "price": 39.9,
+    "specs": {},
+    "stock": 31
+  },
+  {
+    "id": "P085",
+    "name": "Green Tea Bags 100",
+    "category": "Groceries",
+    "description": "Green tea bags box of one hundred",
+    "price": 19.9,
+    "specs": {
+      "count": "100"
+    },
+    "stock": 47
+  },
+  {
+    "id": "P086",
+    "name": "Coffee Beans Arabica 500g",
+    "category": "Groceries",
+    "description": "Whole arabica coffee beans medium roast",
+    "price": 44.9,
+    "specs": {
+      "weight": "500g",
+      "roast": "medium"
+    },
+    "stock": 26
+  },
+  {
+    "id": "P087",
+    "name": "Coffee Beans Arabica 0.5kg",
+    "category": "Groceries",
+    "description": "Arabica beans half kilo bag",
+    "price": 43.9,
+    "specs": {
+      "weight": "0.5kg"
+    },
+    "stock": 0
+  },
+  {
+    "id": "P088",
+    "name": "Dark Chocolate 70% 100g",
+    "category": "Groceries",
+    "description": "70 percent dark chocolate bar",
+    "price": 9.9,
+    "specs": {
+      "weight": "100g",
+      "cocoa": "70%"
+    },
+    "stock": 58
+  },
+  {
+    "id": "P089",
+    "name": "Granola Honey 400g",
+    "category": "Groceries",
+    "description": "Honey granola with nuts and seeds",
+    "price": 16.9,
+    "specs": {
+      "weight": "400g"
+    },
+    "stock": 34
+  },
+  {
+    "id": "P090",
+    "name": "Quinoa 500g",
+    "category": "Groceries",
+    "description": "Organic white quinoa grain",
+    "price": 17.9,
+    "specs": {
+      "weight": "500g"
+    },
+    "stock": 29
+  },
+  {
+    "id": "P091",
+    "name": "Chia Seeds 250g",
+    "category": "Groceries",
+    "description": "Black chia seeds for smoothies",
+    "price": 14.9,
+    "specs": {},
+    "stock": 41
+  },
+  {
+    "id": "P092",
+    "name": "Bluetooth Speaker Portable",
+    "category": "Electronics",
+    "description": "Portable waterproof bluetooth speaker",
+    "price": 119.0,
+    "specs": {
+      "battery": "20h",
+      "waterproof": "IPX7"
+    },
+    "stock": 24
+  },
+  {
+    "id": "P093",
+    "name": "Webcam 1080p",
+    "category": "Electronics",
+    "description": "Full HD webcam with microphone",
+    "price": 99.0,
+    "specs": {
+      "resolution": "1080p"
+    },
+    "stock": 20
+  },
+  {
+    "id": "P094",
+    "name": "Phone Tripod Stand",
+    "category": "Electronics",
+    "description": "Extendable phone tripod with remote",
+    "price": 49.9,
+    "specs": {
+      "height": "1.6m"
+    },
+    "stock": 32
+  },
+  {
+    "id": "P095",
+    "name": "Cast Iron Skillet 26cm",
+    "category": "Home",
+    "description": "Pre seasoned cast iron skillet",
+    "price": 119.0,
+    "specs": {
+      "diameter": "26cm"
+    },
+    "stock": 13
+  },
+  {
+    "id": "P096",
+    "name": "Bath Towel Cotton Large",
+    "category": "Home",
+    "description": "Large cotton bath towel 70x140cm",
+    "price": 39.9,
+    "specs": {
+      "size": "70x140cm"
+    },
+    "stock": 43
+  },
+  {
+    "id": "P097",
+    "name": "Storage Box 30L",
+    "category": "Home",
+    "description": "Stackable storage box with lid 30 litres",
+    "price": 34.9,
+    "specs": {
+      "volume": "30L"
+    },
+    "stock": 38
+  },
+  {
+    "id": "P098",
+    "name": "Foam Roller",
+    "category": "Fitness",
+    "description": "High density foam roller for recovery",
+    "price": 44.9,
+    "specs": {},
+    "stock": 29
+  },
+  {
+    "id": "P099",
+    "name": "Skipping Rope Speed",
+    "category": "Fitness",
+    "description": "Adjustable speed skipping rope",
+    "price": 24.9,
+    "specs": {
+      "length": "3m"
+    },
+    "stock": 51
+  },
+  {
+    "id": "P100",
+    "name": "Magnesium Glycinate",
+    "category": "Health",
+    "description": "Magnesium glycinate capsules for sleep",
+    "price": 49.9,
+    "specs": {
+      "count": "60"
+    },
+    "stock": 36
+  },
+  {
+    "id": "P101",
+    "name": "Lip Balm Natural",
+    "category": "Beauty",
+    "description": "Natural beeswax lip balm",
+    "price": 9.9,
+    "specs": {},
+    "stock": 72
+  },
+  {
+    "id": "P102",
+    "name": "Sticky Notes Pack",
+    "category": "Stationery",
+    "description": "Sticky notes assorted colours 6 pads",
+    "price": 11.9,
+    "specs": {
+      "pads": "6"
+    },
+    "stock": 85
+  }
+]
