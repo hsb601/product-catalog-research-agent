@@ -10,6 +10,16 @@ No API key is required: routing, retrieval, and all money/stock logic are
 deterministic code. An LLM is optional and can only rephrase the final
 answer (see *Deterministic vs LLM* below).
 
+## Demo video
+
+▶ **[Watch the 70-second demo](https://htmlpreview.github.io/?https://github.com/hsb601/product-catalog-research-agent/blob/main/demo.html)**
+— ambiguous search → clarification, shortlist quantities merging across
+turns, out-of-stock error handling, and the golden-set evaluation
+(hit@5 = 1.00), recorded from the actual CLI output. The player is a
+self-contained [`demo.html`](demo.html) in this repo (video embedded, no
+external assets); transcripts of the same scenarios are under *Demo*
+below.
+
 ## Quick start
 
 ```bash
