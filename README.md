@@ -12,7 +12,7 @@ answer (see *Deterministic vs LLM* below).
 
 ## Demo video
 
-▶ **[Watch the 70-second demo](https://htmlpreview.github.io/?https://github.com/hsb601/product-catalog-research-agent/blob/main/demo.html)**
+▶ **[Watch the 70-second demo](https://raw.githack.com/hsb601/product-catalog-research-agent/main/demo.html)**
 — ambiguous search → clarification, shortlist quantities merging across
 turns, out-of-stock error handling, and the golden-set evaluation
 (hit@5 = 1.00), recorded from the actual CLI output. The player is a
